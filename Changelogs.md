@@ -1,3 +1,12 @@
+### Build 12 - supported dark theme and Homebrew.
+#### Release date: 15 Oct 2018.
+##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/10/DBngin.zip) 
+##### SHA: `3f714dfbf270fb1f2928c531af106edb509e85f4c72a12b8f4838e341bb9313d`
+        
+- Supported dark theme.
+- Supported start/stop homebrew services.
+- Fixed a crash bug.
+
 ### Build 10 - The first version.
 #### Release date: 3 Sep 2018.
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/10/DBngin.zip) 
