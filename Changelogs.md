@@ -1,3 +1,10 @@
+### Build 14 - Bug fixes
+#### Release date: 27 Oct 2018.
+##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/14/DBngin.dmg) 
+##### SHA: `5c03167ef76f3a3df27dd8d026407da6a49da3e7badfc2c0a50cc23a61393cc3`
+
+- Fixed a crash bug.
+
 ### Build 12 - supported dark theme and Homebrew.
 #### Release date: 15 Oct 2018.
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/12/DBngin.dmg) 
