@@ -1,3 +1,12 @@
+### Build 16 - Bug fixes
+#### Release date: 16 Feb 2019.
+##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/16/DBngin.dmg) 
+##### SHA: `da0fc018d196e0ff2f114c00b4cce73ab8414e2f6b3ba3b45321f56e454f76ff`
+
+- Added PostgreSQL 11 and Redis 5 binaries.
+- Supported custom config file.
+- Fixed a crash bug.
+
 ### Build 14 - Bug fixes
 #### Release date: 27 Oct 2018.
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/14/DBngin.dmg) 
