@@ -1,3 +1,12 @@
+### Build 20 - Bug fixes
+#### Release date: 22 Apr 2019.
+##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/20/DBngin.dmg) 
+##### SHA: `eed5de44d4f7000aa9722357f4815d2407bbb8873f87f0b667cbfd62b7d8fb32`
+
+- Hardened and Notarized build.
+- Fixed layout issues.
+- Added export window.
+
 ### Build 16 - Bug fixes
 #### Release date: 16 Feb 2019.
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/16/DBngin.dmg) 
