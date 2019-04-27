@@ -1,4 +1,4 @@
-### Build 20 - Bug fixes
+### Build 20 - Enhancements
 #### Release date: 22 Apr 2019.
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/20/DBngin.dmg) 
 ##### SHA: `cc91a7b96a26efb76f9da6eff8d5b0b699102fabb78e8d4af72387a1f4b841f3`
@@ -37,4 +37,4 @@
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/10/DBngin.dmg) 
 ##### SHA: `32f2c4ab72a82e45c12f5464a250a415a95bc8a33989201ad75020a2a4fc80d7`
         
-- The first version, it supports MySQL, PostgreSQL and Redis.
+- The first version, it supports MySQL, PostgreSQL, and Redis.
