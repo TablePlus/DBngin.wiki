@@ -1,7 +1,7 @@
 ### Build 30 - New feature and bug fixes
 #### Release date: 22 Apr 2020.
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/30/DBngin.dmg) 
-##### SHA: `86c8f174ad72c43b2ba0db7b8a447f6ac709e51c38580286ff714ad9d1de0268`
+##### SHA: `4971854fd6d6098de0142729b5dfdff8e6bfd49b94915b577edf062f17f9ecba`
 
 - Updated databases binaries.</li>
 - Bug fixes and improvements.</li>
