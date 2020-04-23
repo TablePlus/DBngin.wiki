@@ -3,8 +3,13 @@
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/30/DBngin.dmg) 
 ##### SHA: `4971854fd6d6098de0142729b5dfdff8e6bfd49b94915b577edf062f17f9ecba`
 
-- Updated databases binaries.</li>
-- Bug fixes and improvements.</li>
+- Added PostgreSQL 12.2
+- Added MySQL 8.0.19
+- Added Redis 5.0.9
+- Supported export binaries variables
+- Supported changing port when the user creates a new engine.
+- Polish UI.
+- Bug fixed and many other improvements.
 
 ### Build 20 - Enhancements
 #### Release date: 22 Apr 2019.
