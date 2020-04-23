@@ -8,8 +8,7 @@
 - Added Redis 5.0.9
 - Supported export binaries variables
 - Supported changing port when the user creates a new engine.
-- Polish UI.
-- Bug fixed and many other improvements.
+- Polish UI, bug fixed, and many other improvements.
 
 ### Build 20 - Enhancements
 #### Release date: 22 Apr 2019.
