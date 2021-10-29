@@ -1,3 +1,16 @@
+### Build 42 - New feature and bug fixes
+#### Release date: 28 Oct 2021.
+##### [Download](https://download.dbngin.com/42/DBngin.dmg) 
+##### SHA: `826d782bdd8a6c901e11c141f2f989422493926020873dc5a3cde5f6a5e608f8`
+
+- Added MySQL 8.0.29 ARM
+
+### Build 36 - New feature and bug fixes
+#### Release date: 20 Mar 2021.
+##### [Download](https://download.dbngin.com/36/DBngin.dmg)
+
+- ARM support.
+
 ### Build 30 - New feature and bug fixes
 #### Release date: 22 Apr 2020.
 ##### [Download](https://s3.amazonaws.com/dbngin-osx-builds/30/DBngin.dmg) 
