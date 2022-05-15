@@ -1,11 +1,11 @@
 ### Build 46 - New feature and bug fixes
 #### Release date: 28 Oct 2021.
-##### [Download](https://download.dbngin.com/46/DBngin.dmg) 
+##### [Download](https://download.dbngin.com/46/DBngin.dmg)
+##### SHA: `db8a5477b3fb8e30f7d5acb1b603581f3b19e4780eac4af3bf92a2f14fce3009`
 
 - Added menu: show database file folder.
 - Added menu: show database server binaries.
-- Fixed bug where TablePlus could not load homebrew services on M1.
-
+- Fixed bug where TablePlus could not load Homebrew services on M1.
 
 ### Build 42 - New feature and bug fixes
 #### Release date: 28 Oct 2021.
