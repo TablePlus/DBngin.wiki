@@ -1,5 +1,5 @@
 ### Build 46 - New feature and bug fixes
-#### Release date: 28 Oct 2021.
+#### Release date: 1 May 2022.
 ##### [Download](https://download.dbngin.com/46/DBngin.dmg)
 ##### SHA: `db8a5477b3fb8e30f7d5acb1b603581f3b19e4780eac4af3bf92a2f14fce3009`
 
