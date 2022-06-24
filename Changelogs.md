@@ -1,3 +1,12 @@
+### Build 52 - New feature and bug fixes
+#### Release date: 24 June 2022.
+##### [Download](https://download.dbngin.com/52/DBngin.dmg)
+##### SHA: `a7c4b55b1138cb4934e34c1f29604670a66fd2ce815a3df8380b0159157ad8f7`
+
+- Redis 7.0.0
+- PostgreSQL 14.3
+- Auto start service on login
+
 ### Build 46 - New feature and bug fixes
 #### Release date: 1 May 2022.
 ##### [Download](https://download.dbngin.com/46/DBngin.dmg)
