@@ -1,3 +1,12 @@
+### Build 64 - Bug fixes
+##### SHA: `244018981774e3a026aaacf683aabbf1f5baeae7dd4732901a9793ac813cf2c9`
+#### Release date: 12 February 2023.
+##### [Download](https://download.dbngin.com/52/DBngin.dmg)
+
+- Bug fixes and improvements.
+- Updated PG 15.1
+- Toolbar app.
+
 ### Build 52 - New feature and bug fixes
 #### Release date: 24 June 2022.
 ##### [Download](https://download.dbngin.com/52/DBngin.dmg)
