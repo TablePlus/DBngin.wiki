@@ -1,7 +1,7 @@
 ### Build 70 - Bug fixes
 ##### SHA: `7c0b16912eea1fc229bd2088dabf2d568e62aa1aafef77f534af9797aac68411`
 #### Release date: 20 February 2024.
-##### [Download](https://download.dbngin.com/70/DBngin.dmg)
+##### [Download](https://files.dbngin.com/macos/70/DBngin.dmg)
 
 - Added PostgreSQL 16.2
 - Bug fixes and improvements.
