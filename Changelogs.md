@@ -1,3 +1,11 @@
+### Build 71 - Bug fixes
+##### SHA: `f2e10dc8c64ac97f64d6bd6c8a8556b625192e8682ebf12e00b2e4fc5e2a8b63`
+#### Release date: 15 May 2024.
+##### [Download](https://files.dbngin.com/macos/71/DBngin.dmg)
+
+- Fixed a crash bug when reorder the item.
+- Some minor bug fixes and improvement.
+
 ### Build 70 - Bug fixes
 ##### SHA: `7c0b16912eea1fc229bd2088dabf2d568e62aa1aafef77f534af9797aac68411`
 #### Release date: 20 February 2024.
